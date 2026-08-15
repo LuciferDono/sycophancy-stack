@@ -1,0 +1,78 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sycophancy-stack",
+  "description": "The two-skill sycophancy stack for Claude Code: deglaze catches when the model half-assed the task; deliberate stops it from bouncing decisions back as menus.",
+  "owner": {
+    "name": "LuciferDono"
+  },
+  "metadata": {
+    "description": "Anti-sycophancy skills for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "deglaze",
+      "source": {
+        "source": "github",
+        "repo": "LuciferDono/deglaze"
+      },
+      "description": "Strip the sycophancy. Makes Claude honestly audit its own claimed-complete work against 17 named under-delivery patterns instead of polishing a summary over half-finished tasks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "LuciferDono"
+      },
+      "homepage": "https://github.com/LuciferDono/deglaze",
+      "repository": "https://github.com/LuciferDono/deglaze",
+      "license": "MIT",
+      "keywords": [
+        "sycophancy",
+        "self-critique",
+        "chain-of-verification",
+        "accountability",
+        "prompt-engineering",
+        "claude-skill",
+        "anti-glaze"
+      ],
+      "category": "quality",
+      "tags": [
+        "skills",
+        "sycophancy",
+        "self-critique",
+        "audit",
+        "accountability"
+      ],
+      "strict": false
+    },
+    {
+      "name": "deliberate",
+      "source": {
+        "source": "github",
+        "repo": "LuciferDono/deliberate"
+      },
+      "description": "Three-agent deliberation loop that converges on ONE recommendation instead of bouncing decisions back as a menu. Fires when the user delegates a substantive decision.",
+      "version": "1.0.0",
+      "author": {
+        "name": "LuciferDono"
+      },
+      "homepage": "https://github.com/LuciferDono/deliberate",
+      "repository": "https://github.com/LuciferDono/deliberate",
+      "license": "MIT",
+      "keywords": [
+        "deliberation",
+        "multi-agent",
+        "multi-agent-debate",
+        "sycophancy",
+        "decision-making",
+        "prompt-engineering",
+        "claude-skill"
+      ],
+      "category": "workflow",
+      "tags": [
+        "skills",
+        "multi-agent",
+        "decision-making",
+        "sycophancy"
+      ],
+      "strict": false
+    }
+  ]
+}
