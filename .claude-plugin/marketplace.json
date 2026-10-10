@@ -48,8 +48,8 @@
         "source": "github",
         "repo": "LuciferDono/deliberate"
       },
-      "description": "Three-agent deliberation loop that converges on ONE recommendation instead of bouncing decisions back as a menu. Fires when the user delegates a substantive decision.",
-      "version": "1.0.0",
+      "description": "Converges on ONE call instead of a menu of options. Two modes: a three-agent sequential loop for value-tradeoff decisions, and a Persona Panel of 3-5 parallel independent experts for domain-expertise decisions.",
+      "version": "1.1.0",
       "author": {
         "name": "LuciferDono"
       },
